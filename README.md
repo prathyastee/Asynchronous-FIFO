@@ -1,2 +1,2 @@
-# Asynchronous-Flip-Flop
-Verilog model of Asynchronous Flip Flop
+# Asynchronous-FIFO
+Verilog model of Asynchronous FIFO
